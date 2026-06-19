@@ -1,0 +1,67 @@
+# Environment Variables
+.env
+.env.*
+*.env
+
+# Virtual Environments
+venv/
+env/
+.venv/
+myenv/
+ENV/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / Packaging
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Logs
+*.log
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Project Generated Files
+traffic_history.csv
+commute_report.csv
+
+# Temporary Files
+*.tmp
+*.temp
+
+# Local Database Files
+
+*.db
+*.sqlite3
